@@ -1,0 +1,22 @@
+{
+  "fixture": "synthetic",
+  "results": [
+    {
+      "category": "search-web",
+      "product": "Source freshness check",
+      "offer": "Flag search results older than the requested time window.",
+      "test": "Check ten fictional results against a known set of timestamps.",
+      "matching_providers": 3,
+      "evidence": [],
+      "caution": "Fictional example. Demand has not been verified."
+    }
+  ],
+  "economics": {
+    "scenario_only": true,
+    "contribution_per_call_usd": 0.006,
+    "break_even_calls_per_month": 10000,
+    "positive_contribution": true
+  },
+  "charged_usd": 0,
+  "payment_authorized": false
+}
