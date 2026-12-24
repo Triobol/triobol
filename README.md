@@ -1,6 +1,20 @@
 # Triobol
 
-**Every token counts.** Triobol helps developers choose APIs for AI agents by comparing what it takes to finish a task correctly.
+**Find the failing test in a long Python run.** Triobol is a free Codex Skill that summarizes verbose `unittest` output and locates Python definitions without importing your code.
+
+[Install the free Skill](docs/SKILL.md) · [Try four tasks with your team](docs/SKILL.md#try-four-tasks) · [Read the source](skills/triobol/SKILL.md)
+
+In Codex, ask:
+
+> Use $skill-installer to install https://github.com/Triobol/triobol/tree/main/skills/triobol
+
+Then try:
+
+> Use $triobol to review my Python tests. Keep the original exit status, list failing tests and tell me if more diagnostics are needed.
+
+The included Python helpers work locally without a Triobol account or API key. They do not upload results. Use non-sensitive examples. Diagnostic text may appear in your AI session. Savings depend on your workflow.
+
+## API research
 
 [Free beta](BETA.md) · [Run the API example](docs/API.md) · [Get study updates](https://github.com/Triobol/triobol/discussions/1)
 
@@ -20,4 +34,4 @@ The cheaper call cost more to finish the task. This illustration holds all other
 - **Building a search or extraction agent?** [Read the four-task beta plan](BETA.md). We’re looking for three developers or teams to compare their own provider choices with guided choices.
 - **Exploring the API?** [Run a local example](docs/API.md) with Python or curl. It shows a separate use case for API builders, exploring a product idea and its break-even point.
 
-The examples use fictional data. The hosted API is not open to the public. This repository contains documentation and sample clients. The recommendation engine and operational datasets remain private.
+The examples use fictional data. The hosted API is not open to the public. This repository contains the free Skill, documentation and sample clients. The recommendation engine and operational datasets remain private.

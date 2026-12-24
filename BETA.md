@@ -1,5 +1,7 @@
 # Free beta · Can better API choices cut retries?
 
+> **Here for the free Codex Skill?** [Install it and try the local four-task exercise](docs/SKILL.md). The API study below is separate.
+
 We’re looking for **three developers or teams** who regularly run web searches or extract data from pages with AI agents. The first round uses synthetic tasks. Participation is free, with no paid API calls, credit card, or automatic upgrade.
 
 **[Request a study update on GitHub](https://github.com/Triobol/triobol/discussions/1)**
