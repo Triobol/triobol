@@ -1,29 +1,33 @@
-# Free beta · Can better API choices cut retries?
+# Can Codex pass the tests and still miss what you asked for?
 
-> **Here for the free Codex Skill?** [Install it and try the local four-task exercise](docs/SKILL.md). The API study below is separate.
+**We're inviting three independent developers or teams who use Codex with Python to try Triobol for free.** We want to find out whether making the goal explicit helps you repeat yourself less and redo less work.
 
-We’re looking for **three developers or teams** who regularly run web searches or extract data from pages with AI agents. The first round uses synthetic tasks. Participation is free, with no paid API calls, credit card, or automatic upgrade.
+Imagine asking for a CSV export of **only the visible rows**. The test checks that a file exists. It passes even though the export includes hidden rows. What check would have caught that?
 
-**[Request a study update on GitHub](https://github.com/Triobol/triobol/discussions/1)**
+## Try it privately in one minute
 
-Comment **Interested** once, or subscribe to the thread without commenting. GitHub comments and profiles are public. Keep contact details, prompts, logs, invoices, keys, and customer information out of the thread.
+[Run the local Skill example](docs/SKILL.md#one-minute-check) from a clone of this repository. It uses fictional test output. Look for the failing test name `test_total` and exit code 1. That failure is intentional. You can stop here without signing up.
 
-## What happens next?
+| Free tool | What you can try today |
+| --- | --- |
+| [Codex Skill](docs/SKILL.md) | Find a failing Python test in verbose output and locate a definition. |
+| [Optional MCP v0.1.0](mcp-free/README.md) | Ask for a missing success criterion or suggest a next check after a failure or mismatch. |
 
-1. **Get the outline.** We’ll post the next steps in the thread. Requesting an update does not enroll you. Guided sessions have not started yet.
-2. **Choose whether to participate.** Before a session, you’ll confirm your goal, budget, freshness limit, and what a correct answer must contain.
-3. **Try four tasks.** You’ll choose a provider yourself for one task in each pair and use a Triobol recommendation for the other. Both approaches use the same free provider list. The starting method alternates across participants.
-4. **Compare the results.** You’ll see the time, retries, corrections, and estimated cost per successful task for each approach. You decide whether the recommendations fit and which method you’d use again.
+The MCP uses fixed rules. It doesn't inspect your implementation or decide whether you met the goal. Its optional test runner can call the tool on a failing run. Codex decides separately when to use tools. We haven't established that Triobol saves time, tokens or rework.
 
-| Pair | Example requirement | What would count as a miss? |
-| --- | --- | --- |
-| Two web searches | Find an official release note from the last 24 hours. | An older release or a third-party summary. |
-| Two extraction tasks | Return the price, currency, and billing period from a sample page. | A missing currency or a yearly price labeled monthly. |
+## Interested in one of the three places?
 
-Failed attempts count toward cost. We track incomplete tasks separately. If no answer meets the requirements, cost per success is undefined. Synthetic results cannot establish actual savings.
+[Open the GitHub discussion](https://github.com/Triobol/triobol/discussions/1) and comment **Interested in the Codex trial** once to request the next update. Solo developers, small teams and teams using multiple agents are welcome. One independent project or organization per place. You can also subscribe silently.
 
-## You control what you share
+This is a public thread. A comment requests information only. It doesn't enroll you or reserve a place. We'll post next steps in the thread. Please don't post contact details, code, prompts, screenshots, logs, credentials or customer data.
 
-Sharing a summary is optional and separate from participation. You can withdraw either permission. You can delete your public comment or unsubscribe on GitHub. We won’t ask for raw records. Before any later study involving real usage, we’ll explain access, retention, withdrawal, and deletion and ask for separate consent.
+## What the optional trial involves
 
-[Back to Triobol](README.md) · [See the local API example](docs/API.md)
+1. Choose [four comparable practice tasks](docs/SKILL.md#try-four-tasks) with fictional data. Write down the expected behavior and required checks before you start each one.
+2. Use your usual approach for tasks 1 and 4, and the free Skill for tasks 2 and 3. Keep the model and settings consistent.
+3. Check both the behavior and the tests. Note privately when you had to explain an existing requirement again or redo work because it was missed. New requirements don't count.
+4. On the next similar task, would you choose Triobol again?
+
+You can decline an interview, keep all results on your device or stop at any time. No Triobol account, card or automatic upgrade. Your usual AI provider charges may apply. Stop if a step would require extra spending. Use only trusted code and non-sensitive examples.
+
+[Back to Triobol](README.md) · [MCP setup and removal](mcp-free/README.md)
