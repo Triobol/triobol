@@ -1,5 +1,13 @@
 # Triobol
 
+## Free MCP beta for Codex
+
+[Download v0.1.0](https://github.com/Triobol/triobol/releases/tag/v0.1.0) · [Install and uninstall](mcp-free/README.md) · [Inspect the Python file](mcp-free/triobol.py)
+
+Get one clarifying question or a next step after a failed check. The optional Python unittest runner calls the local MCP automatically on exit code 1. Codex chooses its own tools separately. No Triobol account or hosted service is needed.
+
+## Free Codex Skill
+
 **Find the failing test in a long Python run.** Triobol is a free Codex Skill that summarizes verbose `unittest` output and locates Python definitions without importing your code.
 
 [Install the free Skill](docs/SKILL.md) · [Try four tasks with your team](docs/SKILL.md#try-four-tasks) · [Read the source](skills/triobol/SKILL.md)
