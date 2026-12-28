@@ -4,6 +4,8 @@
 
 Imagine asking for a CSV export of **only the visible rows**. The test checks that a file exists. It passes even though the export includes hidden rows. What check would have caught that?
 
+[Watch the 20-second demo](https://raw.githubusercontent.com/Triobol/triobol/main/docs/media/triobol-demo.mp4) · 101 sample tests, 100 passes summarized, one failure preserved.
+
 <a name="try-it-privately-in-one-minute"></a>
 
 ## Install with Skills.sh

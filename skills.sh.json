@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Python testing with Codex",
+      "description": "Find failed unittest cases in verbose output and locate Python definitions without importing your project.",
+      "skills": ["triobol"]
+    }
+  ]
+}

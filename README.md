@@ -4,6 +4,16 @@
 
 [Install with Skills.sh](#install-with-skillssh) · [Try the free beta](BETA.md) · [See the Skill on Skills.sh](https://www.skills.sh/triobol/triobol/triobol)
 
+[Watch the 20-second demo](https://raw.githubusercontent.com/Triobol/triobol/main/docs/media/triobol-demo.mp4) · 101 sample tests, 100 passes summarized, one failure preserved.
+
+<details>
+<summary>Play the demo here</summary>
+
+![Triobol finds test_total in a real run of a sample Python suite. Exit code 1 is preserved.](docs/media/triobol-demo.gif)
+
+Edited terminal output from a local run. The sample fails intentionally. The local path is shortened.
+</details>
+
 ## Install with Skills.sh
 
 Review the [Skill files](skills/triobol) first. In a fresh project folder with Node.js and npx available, run this command. `--yes` accepts the defaults without prompting. If you already have Triobol installed, keep your existing copy.
