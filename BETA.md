@@ -1,14 +1,25 @@
-# Can Codex pass the tests and still miss what you asked for?
+# Find a failing Python test with Triobol for Codex
 
 **We're inviting three independent developers or teams who use Codex with Python to try Triobol for free.** We want to find out whether making the goal explicit helps you repeat yourself less and redo less work.
-
-Imagine asking for a CSV export of **only the visible rows**. The test checks that a file exists. It passes even though the export includes hidden rows. What check would have caught that?
-
-[Watch the 20-second demo](https://raw.githubusercontent.com/Triobol/triobol/main/docs/media/triobol-demo.mp4) · 101 sample tests, 100 passes summarized, one failure preserved.
 
 <a name="try-it-privately-in-one-minute"></a>
 
 ## Install with Skills.sh
+
+**Which test would you open first?** Here are three excerpts from a sample run of 101 tests. You can try this part without installing anything.
+
+    Routine passes omitted: 100.
+    FAIL: test_total
+    AssertionError: 15 != 36
+
+<details>
+<summary>Check your answer</summary>
+
+Open `test_total`. The test expected 36 and got 15. Check how the function combines 12 and 3 before changing the test. The sample fails on purpose. Triobol keeps the failure visible and preserves exit code 1.
+
+</details>
+
+[Watch the 20-second demo](https://raw.githubusercontent.com/Triobol/triobol/main/docs/media/triobol-demo.mp4) · [Ask about the free beta](#interested-in-one-of-the-three-places)
 
 Review the [Skill files](skills/triobol) first. In a fresh project folder with Node.js and npx available, run this command. `--yes` accepts the defaults without prompting. If you already have Triobol installed, keep your existing copy.
 
