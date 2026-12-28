@@ -4,9 +4,32 @@
 
 Imagine asking for a CSV export of **only the visible rows**. The test checks that a file exists. It passes even though the export includes hidden rows. What check would have caught that?
 
-## Try it privately in one minute
+<a name="try-it-privately-in-one-minute"></a>
 
-[Run the local Skill example](docs/SKILL.md#one-minute-check) from a clone of this repository. It uses fictional test output. Look for the failing test name `test_total` and exit code 1. That failure is intentional. You can stop here without signing up.
+## Install with Skills.sh
+
+Review the [Skill files](skills/triobol) first. In a fresh project folder with Node.js and npx available, run this command. `--yes` accepts the defaults without prompting. If you already have Triobol installed, keep your existing copy.
+
+```bash
+npx skills add Triobol/triobol --skill triobol --agent codex --yes
+```
+
+Look for `Installed 1 skill` and `.agents/skills/triobol`. A warning about skipping `docs/SKILL.md` refers to the guide. The Skill lives in `skills/triobol`.
+
+[View on Skills.sh](https://www.skills.sh/triobol/triobol/triobol) · [Other installation options](docs/SKILL.md#install). To opt out of [CLI installation telemetry](https://skills.sh/docs/cli) in Bash or Zsh, prefix the command with `DISABLE_TELEMETRY=1`.
+
+## Check your installation
+
+In the same folder, run this one-minute check in Bash or Zsh with Python 3.11 or newer. It uses fictional output and requires no Codex session, MCP server or API key.
+
+```bash
+printf '%s\n' 'FAIL: test_total (suite.Check.test_total)' 'Ran 1 test in 0.001s' 'FAILED (failures=1)' |
+  python3 .agents/skills/triobol/scripts/adaptive.py tests
+```
+
+The summary should include `FAIL: test_total` and the command should exit with status 1. The sample fails on purpose so you can see whether the helper preserves a failure. A missing file or Python error means the check did not run.
+
+[Try four practice tasks](docs/SKILL.md#try-four-tasks) or [request a beta update](#interested-in-one-of-the-three-places). You can also stop here and keep using the Skill privately.
 
 | Free tool | What you can try today |
 | --- | --- |

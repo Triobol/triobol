@@ -4,6 +4,8 @@ Use this free Skill to locate Python functions and inspect long test runs. Pytho
 
 ## Install
 
+For a project-local install with npx, follow the [Skills.sh instructions and installation check](../BETA.md#install-with-skillssh). The examples below use a repository clone.
+
 Review the [Skill files](../skills/triobol) first. In Codex, ask:
 
 > Use $skill-installer to install https://github.com/Triobol/triobol/tree/main/skills/triobol
